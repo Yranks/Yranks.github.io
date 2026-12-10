@@ -1,0 +1,1 @@
+import{K as e}from"./theme.BexwxL_3.js";var t=e({defaults:{"@type":`AggregateRating`}});export{t as aggregateRatingResolver};
