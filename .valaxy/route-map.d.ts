@@ -164,9 +164,9 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
-    '/posts/hello-valaxy': RouteRecordInfo<
-      '/posts/hello-valaxy',
-      '/posts/hello-valaxy',
+    '/posts/FindingMyself': RouteRecordInfo<
+      '/posts/FindingMyself',
+      '/posts/FindingMyself',
       Record<never, never>,
       Record<never, never>,
       | never
@@ -378,9 +378,9 @@ declare module 'vue-router/auto-routes' {
       pathParamNames:
         | never
     }
-    'pages/posts/hello-valaxy.md': {
+    'pages/posts/FindingMyself.md': {
       routes:
-        | '/posts/hello-valaxy'
+        | '/posts/FindingMyself'
       views:
         | never
       pathParamNames:
